@@ -1,21 +1,21 @@
-# Windows Server 2025 & Active Directory Infrastructure
+# Windows Server 2025 & Active Directory – Praktisches Administrationsprojekt
 
-## Project Information
+## Projektinformationen
 
-- **Project Type:** Practical IT Administration Training Project
-- **Training Provider:** Syntax Institut
-- **Year:** 2026
-- **Environment:** Virtual Lab Environment
+- **Projekttyp:** Praktisches IT-Administrationsprojekt im Rahmen einer Weiterbildung
+- **Bildungsträger:** Syntax Institut
+- **Zeitraum:** 2026
+- **Umgebung:** Virtuelle Laborumgebung
 
-## Project Overview
+## Projektübersicht
 
-This project was completed as part of my practical IT administration training at Syntax Institut.
+Dieses Projekt wurde im Rahmen meiner Weiterbildung im Bereich IT-Administration am Syntax Institut durchgeführt.
 
-The objective was to build and manage a Windows Server 2025 environment, configure an Active Directory domain, manage users and groups, implement Group Policy settings, configure file sharing and permissions, and automate administrative tasks using PowerShell.
+Ziel des Projekts war der Aufbau und die Verwaltung einer Windows-Server-2025-Umgebung. Dabei wurden eine Active-Directory-Domäne eingerichtet, Benutzer und Gruppen verwaltet, Gruppenrichtlinien konfiguriert, Dateifreigaben und Zugriffsberechtigungen eingerichtet sowie administrative Aufgaben mit PowerShell automatisiert.
 
-The project also included integrating a Windows 11 client into the domain and verifying the applied configurations.
+Zusätzlich wurde ein Windows-11-Client in die Domäne aufgenommen und die angewendeten Konfigurationen überprüft.
 
-## Technologies Used
+## Verwendete Technologien
 
 - Windows Server 2025
 - Windows 11
@@ -23,61 +23,61 @@ The project also included integrating a Windows 11 client into the domain and ve
 - Active Directory Domain Services (AD DS)
 - DNS
 - DHCP
-- Group Policy (GPO)
-- File Server
-- NTFS and Share Permissions
+- Gruppenrichtlinien (GPO)
+- Windows File Server
+- NTFS- und Freigabeberechtigungen
 - PowerShell
-- Windows Task Scheduler
+- Windows-Aufgabenplanung (Task Scheduler)
 
-## Practical Tasks
+## Durchgeführte praktische Aufgaben
 
-### 1. Active Directory, DNS and DHCP
+### 1. Active Directory, DNS und DHCP
 
-- Installation and configuration of Active Directory Domain Services.
-- Creation and configuration of an Active Directory domain.
-- Creation of Organizational Units (OUs).
-- Management of user accounts and security groups.
-- Configuration and verification of DNS.
-- Configuration of DHCP scopes and address pools.
+- Installation und Konfiguration von Active Directory Domain Services.
+- Einrichtung einer Active-Directory-Domäne.
+- Erstellung und Verwaltung von Organisationseinheiten (OUs).
+- Erstellung und Verwaltung von Benutzerkonten und Sicherheitsgruppen.
+- Konfiguration und Überprüfung des DNS-Dienstes.
+- Einrichtung von DHCP-Bereichen und Adresspools.
 
-### 2. Group Policy Management (GPO)
+### 2. Gruppenrichtlinienverwaltung (GPO)
 
-- Creation and configuration of Group Policy Objects.
-- Configuration of network drive mapping.
-- Configuration of printer deployment through Group Policy.
-- Verification of applied policies on a Windows 11 client.
-- Review of Group Policy results and reports.
+- Erstellung und Konfiguration von Gruppenrichtlinienobjekten.
+- Konfiguration der automatischen Netzlaufwerkzuordnung.
+- Konfiguration der Druckerbereitstellung über Gruppenrichtlinien.
+- Überprüfung der angewendeten Gruppenrichtlinien auf einem Windows-11-Client.
+- Auswertung von Gruppenrichtlinienergebnissen und Berichten.
 
-### 3. File Server and Permissions
+### 3. File Server und Berechtigungsverwaltung
 
-- Configuration of shared folders.
-- Organization of departmental and workstation folders.
-- Configuration of share permissions.
-- Configuration and verification of NTFS permissions.
-- Management of access rights for users and groups.
+- Einrichtung von Netzwerkfreigaben.
+- Strukturierung von Abteilungs- und Arbeitsplatzordnern.
+- Konfiguration von Freigabeberechtigungen.
+- Konfiguration und Überprüfung von NTFS-Berechtigungen.
+- Verwaltung von Zugriffsrechten für Benutzer und Gruppen.
 
-### 4. PowerShell Automation
+### 4. PowerShell-Automatisierung
 
-Development and execution of PowerShell scripts for administrative tasks:
+Erstellung und Ausführung von PowerShell-Skripten zur Automatisierung administrativer Aufgaben:
 
-- `New-KlinikBenutzer.ps1` – Creating user accounts.
-- `Disable-KlinikBenutzer.ps1` – Disabling user accounts.
-- `Get-KlinikKontobericht.ps1` – Generating account reports.
+- `New-KlinikBenutzer.ps1` – Erstellung von Benutzerkonten.
+- `Disable-KlinikBenutzer.ps1` – Deaktivierung von Benutzerkonten.
+- `Get-KlinikKontobericht.ps1` – Erstellung von Benutzerkonto-Berichten.
 
-Additional practical tasks:
+Weitere praktische Aufgaben:
 
-- Creating a scheduled task for a weekly account report.
-- Configuring the task to run every Monday at 06:00.
-- Reviewing PowerShell command history and administrative operations.
+- Erstellung einer geplanten Aufgabe zur regelmäßigen Erstellung eines Benutzerkonto-Berichts.
+- Konfiguration der automatischen Ausführung jeden Montag um 06:00 Uhr.
+- Überprüfung der PowerShell-Befehle und administrativen Abläufe.
 
-### 5. Windows 11 Client Integration
+### 5. Integration eines Windows-11-Clients
 
-- Joining a Windows 11 client to the Active Directory domain.
-- Verifying domain membership.
-- Checking Group Policy application.
-- Verifying network drive and printer configurations.
+- Aufnahme eines Windows-11-Clients in die Active-Directory-Domäne.
+- Überprüfung der Domänenmitgliedschaft.
+- Kontrolle der angewendeten Gruppenrichtlinien.
+- Überprüfung der Netzlaufwerk- und Druckerkonfiguration.
 
-## Repository Structure
+## Repository-Struktur
 
 ```text
 windows-server-active-directory-lab/
@@ -95,14 +95,14 @@ windows-server-active-directory-lab/
 └── README.md
 ```
 
-## Documentation and Evidence
+## Projektdokumentation und Nachweise
 
-This repository contains screenshots, configuration examples and PowerShell scripts documenting the practical exercises and results of the project.
+Dieses Repository enthält Screenshots, Konfigurationsnachweise und PowerShell-Skripte, die die durchgeführten praktischen Übungen und deren Ergebnisse dokumentieren.
 
-The documentation is organized into separate folders to make the individual administration topics easier to review.
+Die Dateien sind thematisch in separaten Ordnern organisiert, um eine übersichtliche und nachvollziehbare Dokumentation der einzelnen Administrationsbereiche zu ermöglichen.
 
-## Disclaimer
+## Hinweis
 
-This project was completed in a virtual training lab as part of my professional IT training at Syntax Institut.
+Dieses Projekt wurde im Rahmen meiner beruflichen Weiterbildung am Syntax Institut in einer virtuellen Laborumgebung durchgeführt.
 
-It is a practical learning project and does not represent a production environment or professional work experience.
+Es handelt sich um ein praktisches Schulungsprojekt und nicht um eine produktive Unternehmensumgebung oder berufliche Projekterfahrung.
